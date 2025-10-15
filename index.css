@@ -1,0 +1,203 @@
+/* 🎉 Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, cursive;
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("images/heart.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: black;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* 🖼️ Main Container */
+.container {
+  padding: 10px 10px;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* 🎈 Heading */
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 5px;
+}
+
+/* 🖼️ Photo Frame */
+.photo-frame {
+  margin: 10px auto;
+  border: 2px dashed #fff;
+  padding: 5px;
+  border-radius: 15px;
+  width: fit-content;
+  text-align: center;
+}
+
+.photo-frame img {
+  width: 100%;
+  max-height: 300px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* 💬 Birthday Message */
+.message {
+  font-size: 1.2em;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+/* ⏳ Countdown */
+.countdown {
+  font-size: 1em;
+  margin-top: 30px;
+}
+
+#timer {
+  font-size: 1.8em;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* ✨ Canvas Sparkle */
+canvas#sparkle {
+  position: relative;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* 🌸 Falling Flowers */
+.flower-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1000;
+}
+
+.flower {
+  position: absolute;
+  width: 30px;
+  animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-100px) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* 💌 More Wishes Section */
+.more-wishes {
+  background-color: rgba(24, 24, 21, 0.488);
+  padding: 60px 20px;
+  color: white;
+  font-size: 1.1em;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.wish-note {
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+.extra-img {
+  width: 150px;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+
+.surprise-btn {
+  margin: 20px;
+  padding: 10px 20px;
+  font-size: 1em;
+  background: pink;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.popup-card {
+  display: none;
+  position: fixed;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border: 2px solid #e91e63;
+  border-radius: 15px;
+  z-index: 999;
+  font-size: 1.2em;
+}
+
+
+.gallery-img {
+  width: 100px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.lightbox {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  justify-content: center;
+  align-items: center;
+}
+.lightbox img {
+  max-width: 90%;
+  border-radius: 20px;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.8em;
+  }
+  .photo-frame img, .cake-img {
+    width: 90%;
+  }
+  .surprise-btn, .message {
+    font-size: 1em;
+  }
+}
+
+#musicBtn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #ff69b4;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+#decoratebtn {
+  position: fixed;
+  top: 60px;
+  right: 70px;
+  background-color: #c4313d;
+  border: none;
+  padding: 10px 3px;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}

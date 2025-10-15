@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday 🎉</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <canvas id="sparkle"></canvas>
+
+  <!-- 💖 Main Wish Section -->
+  <div class="container" id="mainWish">
+    <h1>Happy Birthday, <span id="name">champu!!!!</span> 🎂</h1>
+
+    <div class="photo-frame">
+      <img src="images/girlflower.jpg" alt="Happy Birthday!" />
+    </div>
+
+    <div class="flower-container"></div>
+
+    <p class="message" id="typedMessage"></p>
+
+    <div class="countdown">
+      <h2>Countdown to your special day:</h2>
+      <div id="timer"></div>
+    </div>
+  </div>
+
+  <!-- 📸 Photo Gallery -->
+  <div class="gallery">
+    <h2>Some pic remembered u 💖</h2>
+    <h6>(Click one to see your surprise!)</h6>
+    <img src="images/gift1.jpg" onclick="handleImageClick('images/gift1.jpg', 'Your smile is priceless 😍')" class="gallery-img" />
+    <img src="images/gift2.jpg" onclick="handleImageClick('images/gift2.jpg', 'A magical day blossom as these flower 🌸')" class="gallery-img" />
+    <img src="images/gift3.jpg" onclick="handleImageClick('images/gift3.jpg', 'The birthday party surprise! 🎉')" class="gallery-img" />
+  </div>
+
+
+  <div>
+    <button id="decoratebtn">🎵 Make some decoration✨ </button>
+  </div>
+
+  
+  <!-- 🎁 More Wishes -->
+  <div class="more-wishes" id="moreWishes">
+    <h2>More for You 💌</h2>
+    <p class="wish-note">You’re the spark in my life, the one who makes everything better just by being there. 🌹</p>
+    <img src="images/flower.png" class="extra-img" alt="Flower" />
+    <p class="wish-note">You deserve all the magic the universe holds — not just today but every day. 💖</p>
+  </div>
+
+  <!-- 🔍 Lightbox -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Preview">
+  </div>
+  <button id="musicBtn">🎵 Play Music</button>
+
+<audio id="bgMusic" src="images/your-music.mp3.mp3" preload="auto"></audio>
+
+  <script src="index.js"></script>
+</body>
+</html>
